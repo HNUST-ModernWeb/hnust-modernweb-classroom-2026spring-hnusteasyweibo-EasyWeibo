@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>发布分享 - 简易微博</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo">📱 简易微博</h1>
+            <nav>
+                <a href="index.html" class="nav-link">🏠 首页</a>
+                <a href="post.html" class="nav-link active">✏️ 发布</a>
+                <a href="profile.html" class="nav-link">👤 我的</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="post-form-container">
+            <h1>发布新分享</h1>
+            <form id="postForm">
+                <div class="form-group">
+                    <textarea id="postContent" placeholder="分享你的想法..." rows="6" maxlength="500" required></textarea>
+                    <div class="char-counter">
+                        <span id="charCount">0</span>/500
+                    </div>
+                </div>
+                
+                <div class="image-upload">
+                    <input type="file" id="postImage" accept="image/*" style="display:none;">
+                    <label for="postImage" class="btn-upload-large">
+                        <span>📷 添加图片（可选）</span>
+                    </label>
+                    <div id="imagePreview" class="image-preview"></div>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" onclick="window.location.href='index.html'" class="btn btn-secondary">取消</button>
+                    <button type="submit" class="btn btn-primary">发布分享</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="js/post.js"></script>
+</body>
+</html>
